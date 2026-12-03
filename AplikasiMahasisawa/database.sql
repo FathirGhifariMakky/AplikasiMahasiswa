@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS db_akademik;
+USE db_akademik;
+
+CREATE TABLE IF NOT EXISTS tbl_mahasiswa (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    npm VARCHAR(20) NOT NULL,
+    nama VARCHAR(100) NOT NULL,
+    kelas VARCHAR(20) NOT NULL
+);

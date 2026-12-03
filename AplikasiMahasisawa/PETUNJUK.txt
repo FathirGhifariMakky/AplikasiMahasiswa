@@ -1,0 +1,17 @@
+PETUNJUK MENJALANKAN PROJECT
+
+1. Ekstrak ZIP ini.
+2. Pastikan JDK 17 atau lebih baru terpasang.
+3. Jalankan MySQL (misalnya melalui XAMPP).
+4. Buat database db_akademik. Jalankan isi file database.sql melalui phpMyAdmin.
+5. Buka NetBeans, pilih File > Open Project, lalu pilih folder AplikasiMahasisawa
+   yang berisi pom.xml.
+6. Tunggu Maven mengunduh dependency. Pastikan komputer terhubung ke internet.
+7. Jika password MySQL root tidak kosong, ubah properti
+   hibernate.connection.password di src/main/resources/hibernate.cfg.xml.
+8. Jalankan project menggunakan Run Project.
+
+Catatan:
+- Project ini memakai Hibernate 6.4.4.Final, MySQL Connector/J 8.3.0, dan Java 17.
+- Hibernate hbm2ddl.auto=update akan membuat/menyesuaikan tabel berdasarkan entity.
+- ZIP ini tidak menyertakan database MySQL milik temanmu; database dibuat di komputer sendiri.
